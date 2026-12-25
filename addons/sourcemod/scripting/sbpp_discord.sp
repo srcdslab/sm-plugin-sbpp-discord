@@ -19,7 +19,7 @@ public Plugin myinfo =
 {
 	name 		= PLUGIN_NAME,
 	author 		= ".Rushaway, Dolly, koen",
-	version 	= "1.0.3",
+	version 	= "1.0.4",
 	description = "Send Sourcebans Punishments notifications to discord",
 	url 		= "https://nide.gg"
 };
